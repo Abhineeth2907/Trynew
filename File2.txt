@@ -1,0 +1,1 @@
+A powerful server is divided into multiple Virtual Machines (VMs) using software called a hypervisor.
